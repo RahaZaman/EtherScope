@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/index.ts","./src/components/addressinspector.tsx","./src/components/livechainfeed.tsx","./src/components/sendeth.tsx","./src/components/walletgenerator.tsx"],"version":"5.9.3"}
